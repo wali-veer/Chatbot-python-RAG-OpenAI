@@ -33,7 +33,7 @@ setx OPENAI_API_KEY "sk-xxx"
 Run:
 
 ```bash
-streamlit run app.py
+streamlit run chatBot.py 
 ```
 
 ## License
